@@ -1,0 +1,1 @@
+{"name": "node-env", "scripts": {"build": "npm install", "test:env": "node --test test.js"}, "dependencies": {"dotenv": "^16.4.5"}}
